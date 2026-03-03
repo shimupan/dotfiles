@@ -1,0 +1,7 @@
+[include]
+	path = ~/.gitconfig.local
+[alias]
+	modify = !git add . && git commit --amend --no-edit # add to prev commit
+	uncommit = reset --soft HEAD^
+[push]
+	autoSetupRemote = true
