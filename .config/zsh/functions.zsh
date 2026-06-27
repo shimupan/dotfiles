@@ -45,3 +45,7 @@ tdt() {
         tmux kill-session -t "${line%%  *}"
       done
 }
+
+gnb() {
+  git checkout -b "$USER-$(date +%Y%m%d-%H%M%S)${1:+-$1}"
+}

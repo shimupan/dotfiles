@@ -2,6 +2,8 @@ local wezterm = require("wezterm")
 
 local config = wezterm.config_builder()
 
+config.enable_kitty_keyboard = true
+
 config.font = wezterm.font("SF Mono")
 config.font_size = 21 
 
